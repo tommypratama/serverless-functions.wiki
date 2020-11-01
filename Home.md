@@ -69,5 +69,6 @@ Pada `netlify.toml`, tambahkan `[[redirects]]`:
   to = "/.netlify/functions/:splat"
   status = 200
 ```
+- https://docs.netlify.com/routing/overview/
 
 Sekarang coba akses url pada `http://localhost:8888/api/hello`.
