@@ -64,6 +64,7 @@ Pada `netlify.toml`, tambahkan `[[redirects]]`:
 ```toml
 [build]
   functions = "functions"
+
 [[redirects]]
   from = "/api/*"
   to = "/.netlify/functions/:splat"
